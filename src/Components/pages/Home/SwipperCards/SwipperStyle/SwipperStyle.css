@@ -1,0 +1,24 @@
+/* Ранги нуқтаҳои паҳлӯ (Pagination) мисли бренди шумо */
+.project-swiper .swiper-pagination-bullet-active {
+  background: #D4A373 !important;
+  width: 30px;
+  border-radius: 5px;
+}
+
+.project-swiper .swiper-slide {
+  transition: all 0.5s ease;
+  opacity: 0.4; /* Расмҳои паҳлӯӣ хира мешаванд */
+  transform: scale(0.9); /* Расмҳои паҳлӯӣ каме хурд мешаванд */
+}
+
+/* Расми марказӣ равшан ва калон мешавад */
+.project-swiper .swiper-slide-active {
+  opacity: 1;
+  transform: scale(1);
+}
+
+.slide-content img {
+  width: 100%;
+  height: 500px; /* Баландиро мувофиқи хоҳиш иваз кунед */
+  object-fit: cover;
+}
