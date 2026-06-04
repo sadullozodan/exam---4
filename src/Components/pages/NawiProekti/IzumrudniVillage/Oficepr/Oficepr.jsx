@@ -2,20 +2,20 @@ import React from 'react';
 import { MapContainer, TileLayer, Marker, Popup } from 'react-leaflet';
 import 'leaflet/dist/leaflet.css';
 import L from 'leaflet';
-
+import {useTranslation} from "../../../../../../node_modules/react-i18next";
 
 const customIcon = new L.Icon({
   iconUrl: 'https://cdn-icons-png.flaticon.com/512/684/684908.png', 
   iconSize: [38, 38],
 });
-
 const SalesOfficeMap = () => {
   const position = [55.7441, 49.2045];
-
+  
+  const {t} = useTranslation();
   return (
     <section className="py-16 px-4  max-w-7xl mx-auto font-sans">
       <h2 className="text-3xl font-bold mb-10 uppercase tracking-tight">
-        <span className="text-[#f2a96b] font-light italic">ОФИС</span> ПРОДАЖ
+        <span className="text-[#f2a96b] font-light italic">{t("text252")}</span> {t("text253")}
       </h2>
 
       <div className="relative h-[500px] w-full rounded-sm overflow-hidden shadow-lg border border-gray-100">
@@ -31,25 +31,25 @@ const SalesOfficeMap = () => {
           />
           <Marker position={position} icon={customIcon}>
             <Popup>
-              <strong>Win Dom</strong> <br /> Центральный офис
+              <strong>Win Dom</strong> <br /> {t("text299")}
             </Popup>
           </Marker>
         </MapContainer>
         <div className="absolute top-10 left-10 z-[1000] bg-white p-8 shadow-2xl max-w-sm hidden md:block border-t-4 border-[#f2a96b]">
           <h3 className="text-2xl font-bold mb-2 text-gray-900 leading-tight">
-            Центральный офис
+            {t("text254")}
           </h3>
           <p className="text-gray-500 text-sm mb-6">
-            вы можете обратиться к нашим менеджерам по любому вопросу
+            {t("text255")}
           </p>
           <div className="space-y-4 text-gray-800">
             <div className="flex items-start gap-3">
               <span className="text-[#f2a96b] text-xl">📍</span>
-              <p>г. Казань, ул. Яркая 31 Б</p>
+              <p>{t("text256")}</p>
             </div>
             <div className="flex items-start gap-3">
               <span className="text-[#f2a96b] text-xl">🕒</span>
-              <p>Пн-Сб: с 9:00 до 18:00</p>
+              <p>{t("text257")}</p>
             </div>
             <div className="flex items-start gap-3">
               <span className="text-[#f2a96b] text-xl">📞</span>
@@ -57,7 +57,7 @@ const SalesOfficeMap = () => {
             </div>
           </div>
           <button className="mt-8 w-full bg-[#f2a96b] text-white py-3 font-bold uppercase text-xs tracking-widest hover:bg-[#e0985a] transition-colors">
-            Проложить маршрут
+            {t("text258")}
           </button>
         </div>
       </div>

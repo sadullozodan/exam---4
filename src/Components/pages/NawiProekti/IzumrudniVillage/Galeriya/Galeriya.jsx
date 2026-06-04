@@ -2,29 +2,30 @@ import React from 'react';
 import { Swiper, SwiperSlide } from 'swiper/react';
 import { Pagination } from 'swiper/modules';
 import rt from "../../../../../assets/Image/Rectangle 72.png"
-
+import { useTranslation } from '../../../../../../node_modules/react-i18next';
 import 'swiper/css';
 import 'swiper/css/pagination';
 
 const ProjectsGallery = () => {
+  const {t}= useTranslation()
   const projects = [
     {
       id: 1,
       image: rt,
       title: "Проект WIN20",
-      year: "дом сдан в 2021 году",
+      year: t("text294"),
     },
     {
       id: 2,
       image: rt,
       title: "Проект WIN15",
-      year: "дом сдан в 2022 году",
+      year: t("text295"),
     },
     {
       id: 3,
       image: rt,
       title: "Проект WIN30",
-      year: "дом сдан в 2023 году",
+      year: t("text296"),
     },
   ];
 
@@ -32,7 +33,7 @@ const ProjectsGallery = () => {
     <section className="py-16 bg-white">
       <div className="max-w-7xl mx-auto px-4">
         <h2 className="text-3xl md:text-4xl font-bold mb-10 uppercase tracking-tight">
-          ГАЛЕРЕЯ <span className="text-orange-400 font-light italic">ПОСТРОЕННЫХ ДОМОВ</span>
+          {t("text298")} <span className="text-orange-400 font-light italic">{t("text297")}</span>
         </h2>
         <Swiper
           modules={[Pagination]}
@@ -54,7 +55,6 @@ const ProjectsGallery = () => {
           {projects.map((project) => (
             <SwiperSlide key={project.id}>
               <div className="relative group overflow-hidden rounded-sm shadow-lg">
-                {/* Акс */}
                 <img 
                   src={project.image} 
                   alt={project.title}

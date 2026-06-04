@@ -10,12 +10,12 @@ const OurTeamHeader = () => {
     <section className="w-full bg-white pt-16">
       <div className="max-w-7xl mx-auto px-4">
         <h2 className="text-4xl md:text-5xl font-bold tracking-wider mb-8 uppercase">
-          (t{"text183"})<span className="text-[#f2a96b] font-light">(t{"text184"})</span>
+          {t("text183")}<span className="text-[#f2a96b] font-light">{t("text184")}</span>
         </h2>
         <div className="bg-[#f2a96b] w-full py-6 px-8 flex items-center">
           <p className="text-white text-lg md:text-xl font-medium tracking-wide italic">
             <span className="font-bold not-italic mr-2">WIN DOM —</span> 
-            (t{"text185"})
+            {t("text185")}
           </p>
         </div>
       </div>

@@ -47,7 +47,7 @@ const Card = () => {
                 to={`/companiya/media/statya`} 
                 className="border border-gray-300 px-6 py-2 w-max text-sm hover:bg-[#f2a96b] hover:border-[#f2a96b] hover:text-white transition-all duration-300"
               >
-                (t{"text162"}),
+                {t("text168")},
               </Link>
             </div>
           </div>

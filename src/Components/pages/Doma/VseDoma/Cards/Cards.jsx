@@ -1,12 +1,15 @@
 import React from 'react';
 import rt from "../../../../../assets/Image/Rectangle 86 (1).png"
 import rt1 from "../../../../../assets/Image/Rectangle 88 (4).png"
+import { useTranslation } from '../../../../../../node_modules/react-i18next';
 const PopularProjects = ({ projects }) => {
+  const {t} = useTranslation();
+
   return (
     <section className="w-full max-w-7xl mx-auto px-4 py-12 font-sans">
       <div className="flex items-center gap-4 mb-10">
         <h2 className="text-3xl md:text-4xl font-light uppercase tracking-wider whitespace-nowrap">
-          Популярные <span className="text-[#EFA35D] font-normal">проекты</span>
+          {t("text279")} <span className="text-[#EFA35D] font-normal">{t("text280")}</span>
         </h2>
         <div className="w-full h-[1px] bg-[#EFA35D] opacity-30"></div>
       </div>
@@ -30,7 +33,7 @@ const PopularProjects = ({ projects }) => {
                 </span>
               </div>
               <button className="w-full md:w-auto px-10 py-3 border border-[#EFA35D] text-gray-800 text-sm font-medium uppercase tracking-widest hover:bg-[#EFA35D] hover:text-white transition-all duration-300">
-                Детали проекта
+                {t("text281")}
               </button>
             </div>
           </div>

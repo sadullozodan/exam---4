@@ -26,7 +26,7 @@ const TeamMembers = () => {
       <div className="flex flex-col lg:flex-row gap-12">
         <div className="lg:w-2/3">
           <p className="text-gray-700 text-lg mb-12 max-w-2xl leading-relaxed">
-            (t{"text182"})
+            {t("text182")}
           </p>
 
           <div className="grid md:grid-cols-2 gap-8">

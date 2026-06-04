@@ -20,7 +20,7 @@ const Team = () => {
         </div>
         <div className="lg:w-2/3">
           <p className="text-gray-700 mb-10 text-lg">
-            (t{"text173"})
+            {t("text173")}
           </p>
           <div className="grid md:grid-cols-2 gap-8">
             {managers.map((m) => (
@@ -40,7 +40,7 @@ const Team = () => {
           to="/" 
           className="flex items-center gap-2 text-[#f2a96b] text-lg font-medium hover:translate-x-[-5px] transition-transform"
         >
-          <span className="text-2xl">‹</span> (t{"text174"})
+          <span className="text-2xl">‹</span> {t("text174")}
         </Link>
       </footer>
     </div>

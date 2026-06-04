@@ -1,15 +1,17 @@
 import React from 'react';
-// Суратҳоро импорт кун
+import {useTranslation} from 'react-i18next';
 import ImgLeft from "../../../../../assets/Image/Rectangle 72 (3).png";
 import ImgMain from "../../../../../assets/Image/Rectangle 72 (2).png";
 import ImgRight from "../../../../../assets/Image/Rectangle 73.png";
 
 const GallerySlider = () => {
+  const {t} = useTranslation();
+
   return (
     <section className="w-full py-12 bg-white font-sans">
       <div className="max-w-[1400px] mx-auto px-4">
         <h2 className="text-3xl md:text-4xl font-bold mb-12 uppercase tracking-wide">
-          ГАЛЕРЕЯ <span className="text-[#e6a15c]">ПОСТРОЕННЫХ ДОМОВ</span>
+          {t("text343")} <span className="text-[#e6a15c]">{t("text344")}</span>
         </h2>
         <div className="relative flex items-end justify-center gap-2 overflow-hidden">
           <div className="relative w-1/4 h-[400px] flex-shrink-0">
@@ -20,10 +22,10 @@ const GallerySlider = () => {
             <img src={ImgMain} className="w-full h-full object-cover" alt="main" />
             <div className="absolute bottom-10 left-6 bg-white p-8 min-w-[280px]">
               <h3 className="text-xl font-bold text-black mb-1">
-                Проект WIN8
+                {t("text345")}
               </h3>
               <p className="text-gray-700 italic text-sm">
-                дом сдан в 2020 году
+                {t("text346")}
               </p>
             </div>
           </div>

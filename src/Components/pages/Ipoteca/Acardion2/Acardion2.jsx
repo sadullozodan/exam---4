@@ -1,18 +1,19 @@
 import React, { useState } from 'react';
-
+import { useTranslation } from '../../../../../node_modules/react-i18next';
 const FAQAccordion2 = () => {
   const [openIndex, setOpenIndex] = useState(0);
+  const { t } = useTranslation();
 
   const questions = [
     {
       id: 1,
-      question: "Есть ли требование к гражданству?",
-      answer: "По стандартным программам требования к гражданству нет. Ипотека с Господдержкой и Семейная ипотека распространяется только на граждан РФ."
+      question: t("text207"),
+      answer: t("text208")
     },
     {
       id: 2,
-      question: "Я работаю неофициально. У меня есть шанс получить ипотеку?",
-      answer: "Да, ипотеку получить возможно. Практические все наши банки-партнеры могут рассмотреть заявку на ипотечный кредит по двум документам, без предоставления документов о трудоустройстве. Для этого необходимо заполнить анкету, паспорт и СНИЛС."
+      question: t("text209"),
+      answer: t("text210")
     }
   ];
 

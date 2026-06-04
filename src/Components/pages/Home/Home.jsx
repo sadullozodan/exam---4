@@ -1,6 +1,6 @@
 import { FaYoutube, FaVk, FaLinkedinIn, FaTumblr } from "react-icons/fa";
 import React, { useState } from 'react';
-import img from "../../../assets/Image/Rectangle 37.png"
+
 import { useTranslation } from '../../../../node_modules/react-i18next';
 import rtn from "../../../assets/Image/Rectangle 64.png"
 import { ReactCompareSlider, ReactCompareSliderImage } from 'react-compare-slider';
@@ -16,6 +16,7 @@ import MediaSection from "./Smi/Smi";
 import ReviewsSection from "./Komenti/Komenti";
 import NewsSection from "./NovostiHome/NovostiHome";
 import ProjectCards from "./Komenti/KvartalHome/KvartalHome";
+import HeroSection from "./herosection/herosection";
 export default function Home() {
 const [isModalOpen, setIsModalOpen] = useState(false);
 const [isSuccessOpen, setIsSuccessOpen] = useState(false);
@@ -23,7 +24,8 @@ const [formData, setFormData] = useState({ name: '', phone: '' });
 const { t, i18n } = useTranslation();
   return (
     <>
-    <div className="relative w-full">
+    <HeroSection/>
+    {/* <div className="relative w-full">
       <section 
         className="relative h-screen min-h-[600px] flex items-center bg-cover bg-center bg-no-repeat"
         style={{ 
@@ -62,7 +64,7 @@ const { t, i18n } = useTranslation();
           <span className="text-white text-xs font-bold tracking-widest uppercase">{t("text41")}</span>
         </div>
       </section>
-    </div>
+    </div> */}
     <section className="py-20 bg-white">
       <div className="container mx-auto px-6">
         

@@ -45,7 +45,7 @@ const Cardinal = () => {
                 to="/companiya/media/statya" 
                 className="border border-orange-200 px-6 py-2 w-max text-sm text-gray-700 hover:bg-[#f2a96b] hover:text-white transition-all"
               >
-               (t{"text162"})
+                {t("text168")},
               </Link>
             </div>
           </div>

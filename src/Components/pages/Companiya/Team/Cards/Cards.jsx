@@ -46,10 +46,10 @@ const TeamCards = () => {
             </div>
             <div className="flex w-[90%] gap-2 mt-2">
               <button className="flex-1 bg-[#f2a96b] text-white py-2 text-sm font-medium hover:bg-[#d98a4f] transition-colors">
-             (t{"text175"})
+                {t("text175")}
               </button>
               <button className="flex-1 border border-gray-300 text-gray-800 py-2 text-sm font-medium hover:bg-gray-50 transition-colors">
-                (t{"text176"})
+                {t("text176")}
               </button>
             </div>
           </div>

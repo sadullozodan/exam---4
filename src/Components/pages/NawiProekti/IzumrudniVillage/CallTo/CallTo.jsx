@@ -1,8 +1,10 @@
 import React from 'react';
 import img5 from "../../../../../assets/Image/Rectangle 189.png"
+import {useTranslation} from "../../../../../../node_modules/react-i18next";
 
 
 const BookingBanner = () => {
+  const { t } = useTranslation();
   return (
     <section className="relative w-full h-[400px] flex items-center justify-center overflow-hidden">
       <div 
@@ -14,22 +16,22 @@ const BookingBanner = () => {
       ></div>
       <div className="relative z-10 text-center px-4 max-w-4xl mx-auto">
         <h2 className="text-white text-2xl md:text-4xl font-bold uppercase tracking-widest leading-tight mb-6">
-          СПЕШИТЕ ЗАБРОНИРОВАТЬ ДОМ <br />
-          В КОТТЕДЖНОМ ПОСЕЛКЕ <span className="text-[#f2a96b]">ИЗУМРУДНЫЙ VILLAGE</span>
+          {t("text288")} <br />
+          {t("text289")}<span className="text-[#f2a96b]">{t("text290")}</span>
         </h2>
         <div className="flex items-center justify-center mb-6">
           <div className="h-[1px] w-full bg-gray-400 opacity-50"></div>
         </div>
 
         <p className="text-white text-lg md:text-xl font-medium mb-10">
-          Количество свободных участков: <span className="text-2xl font-bold">12</span>
+          {t("text291")} <span className="text-2xl font-bold">12</span>
         </p>
         <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">
           <button className="bg-[#f2a96b] text-white px-8 py-4 uppercase font-bold text-sm tracking-wider hover:bg-[#e0985a] transition-colors w-full sm:w-auto">
-            СВЯЗАТЬСЯ С МЕНЕДЖЕРОМ
+            {t("text292")}
           </button>
           <button className="bg-white/80 hover:bg-white text-black px-8 py-4 uppercase font-bold text-sm tracking-wider transition-colors w-full sm:w-auto">
-            ОСТАВИТЬ ЗАЯВКУ
+            {t("text293")}
           </button>
         </div>
       </div>

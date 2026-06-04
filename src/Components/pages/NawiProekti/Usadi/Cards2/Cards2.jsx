@@ -1,13 +1,14 @@
 import React from 'react';
 import { BsHouseHeart } from 'react-icons/bs'; 
 import { HiOutlineAdjustmentsHorizontal } from 'react-icons/hi2'; 
-
+import {useTranslation} from '../../../../../../node_modules/react-i18next'
 
 import img1 from "../../../../../assets/Image/Rectangle 189 (5).png";
 import img2 from "../../../../../assets/Image/Rectangle 190 (3).png";
 import { FaHome, FaTools, FaShieldAlt } from 'react-icons/fa';
 
 export const AboutProject = () => {
+  const {t} = useTranslation();
   return (
     <section className="w-full py-20 px-6 bg-white">
       <div className="max-w-[1200px] mx-auto flex flex-col md:flex-row items-start gap-16">
@@ -32,32 +33,32 @@ export const AboutProject = () => {
           <div className="flex items-center gap-3 mb-8">
             <div className="w-4 h-4 rounded-full border-2 border-[#f1a35b]"></div>
             <h2 className="text-[#f1a35b] text-3xl font-extrabold uppercase tracking-widest">
-              О ПРОЕКТЕ
+              {t("text356")}
             </h2>
           </div>
 
           <p className="text-gray-900 text-xl font-bold leading-snug mb-12 max-w-md">
-            Усады - это проектное строительство частных домов на территории поселка Усады (г. Казань)
+              {t("text357")}
           </p>
           <div className="space-y-10">
             <div className="flex items-center gap-6">
               <div className="text-4xl text-gray-800"><FaHome /></div>
               <p className="text-gray-900 font-bold uppercase text-sm md:text-base tracking-tight">
-                Строительство домов под ключ
+                {t("text358")}
               </p>
             </div>
 
             <div className="flex items-center gap-6">
               <div className="text-4xl text-gray-800"><FaTools /></div>
               <p className="text-gray-900 font-bold uppercase text-sm md:text-base tracking-tight">
-                Подвод всех коммуникаций
+               {t("text359")}
               </p>
             </div>
 
             <div className="flex items-center gap-6">
               <div className="text-4xl text-gray-800"><FaShieldAlt /></div>
               <p className="text-gray-900 font-bold uppercase text-sm md:text-base tracking-tight leading-tight">
-                Закрытая территория с пропускной <br /> системой безопасности
+                {t("text360")} <br />{t("text361")}
               </p>
             </div>
           </div>

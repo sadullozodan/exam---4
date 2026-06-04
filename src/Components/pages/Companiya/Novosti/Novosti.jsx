@@ -16,7 +16,7 @@ const years = ['2017', '2018', '2019', '2020', '2021', '2022', '2023'];
     <>   
     <div className="max-w-7xl mx-auto px-6 py-12 font-sans">
      <h1 className="text-4xl font-bold uppercase tracking-wider mb-8 text-black">
-        {t("text157")}
+      {t("text152")}
       </h1>
       <div className="flex flex-wrap gap-2 mb-12">
         {years.map((year) => (

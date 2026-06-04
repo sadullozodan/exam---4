@@ -1,6 +1,7 @@
 import { createBrowserRouter, RouterProvider } from "react-router-dom";
 import Layout from "./Layout/Layout";
 import { Suspense, lazy } from "react";
+import Loader from "./loading/loading";
 
 const Home = lazy(() => import("./Components/pages/Home/Home"));
 const Ipoteca = lazy(() => import("./Components/pages/Ipoteca/Ipoteca"));
@@ -32,7 +33,7 @@ const router = createBrowserRouter([
       {
         index: true,
         element: (
-          <Suspense fallback={<div>Load...</div>}>
+          <Suspense fallback={<Loader />}>
             <Home />
           </Suspense>
         ),
@@ -70,7 +71,7 @@ const router = createBrowserRouter([
       {
         path: "/contacts",
         element: (
-          <Suspense fallback={<div>Load...</div>}>
+          <Suspense fallback={<Loader />}>
             <Contacts />
           </Suspense>
         ),
@@ -86,7 +87,7 @@ const router = createBrowserRouter([
 
 export default function App() {
   return (
-    <Suspense fallback={<div>Loading...</div>}>
+    <Suspense fallback={<Loader />}>
       <RouterProvider router={router} />
     </Suspense>
   );

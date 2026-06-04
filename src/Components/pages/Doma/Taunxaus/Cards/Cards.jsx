@@ -5,8 +5,9 @@ const HomeIcon = () => (
   </svg>
 );
 import img1 from "../../../../../assets/Image/Rectangle 122 (3).png"
-
+import { useTranslation } from '../../../../../../node_modules/react-i18next';
 const HouseCard = ({ image, title }) => {
+  const {t} = useTranslation();
   return (
     <div className="bg-white border border-gray-100 shadow-sm overflow-hidden flex flex-col h-full">
       <div className="relative h-64 overflow-hidden">
@@ -25,27 +26,27 @@ const HouseCard = ({ image, title }) => {
         <div className="space-y-4 mb-8 text-gray-700">
           <div className="flex items-center gap-3">
             <HomeIcon />
-            <span className="text-sm">Площадь дома - 139,8 м2</span>
+            <span className="text-sm">{t("text273")}</span>
           </div>
           <div className="flex items-center gap-3">
             <HomeIcon />
-            <span className="text-sm">Площадь участка - 5,1 сот.</span>
+            <span className="text-sm">{t("text274")}</span>
           </div>
           <div className="flex items-center gap-3">
             <HomeIcon />
-            <span className="text-sm">Тип участка - ИЖС</span>
+            <span className="text-sm">{t("text275")}</span>
           </div>
           <div className="flex items-center gap-3">
             <HomeIcon />
-            <span className="text-sm">Количество этажей - 2</span>
+            <span className="text-sm">{t("text276")}</span>
           </div>
           <div className="flex items-center gap-3">
             <HomeIcon />
-            <span className="text-sm">Количество комнат - 5</span>
+            <span className="text-sm">{t("text277")}</span>
           </div>
         </div>
         <button className="mt-auto w-full py-3 border border-gray-200 text-sm font-medium hover:bg-gray-50 transition-colors uppercase tracking-wider">
-          Детали проекта
+          {t("text278")}
         </button>
       </div>
     </div>

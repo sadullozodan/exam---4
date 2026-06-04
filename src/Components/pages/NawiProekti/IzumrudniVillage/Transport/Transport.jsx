@@ -1,33 +1,32 @@
 import React from 'react';
-
+import {useTranslation} from '../../../../../../node_modules/react-i18next';
 const TransportAccessibility = () => {
+  const {t} = useTranslation();
   const stats = [
-    { time: "3 мин", label: "до автобусной остановки" },
-    { time: "5 мин", label: "до детского сада и школы" },
-    { time: "8 мин", label: "до лесопарка Дубрава" },
+    { time: "3 мин", label: t("text319") },
+    { time: "5 мин", label: t("text320") },
+    { time: "8 мин", label: t("text321") },
   ];
 
   const malls = [
-    { id: 1, name: "ТЦ Южный", time: "26 минут" },
-    { id: 2, name: "ТЦ Мега", time: "28 минут" },
-    { id: 3, name: "ТЦ Кольцо", time: "32 минуты" },
-    { id: 4, name: "ТЦ Парк Хаус", time: "45 минут" },
+    { id: 1, name: t("text322"), time: "26 минут" },
+    { id: 2, name: t("text323"), time: "28 минут" },
+    { id: 3, name: t("text324"), time: "32 минуты" },
+    { id: 4, name: t("text325"), time: "45 минут" },
   ];
 
   return (
     <section className="bg-white py-36 px-4 font-sans">
       <div className="max-w-6xl mx-auto">
         <h2 className="text-4xl font-light mb-12 uppercase tracking-wider text-black">
-          Транспортная <span className="text-orange-400 italic">доступность</span>
+         {t("text327")} <span className="text-orange-400 italic">{t("text328")}</span>
         </h2>
         <div className="grid md:grid-cols-2 gap-12 mb-16 text-gray-700 leading-relaxed">
           <p>
-            <span className="text-orange-400 font-medium">ИЗУМРУДНЫЙ VILLAGE</span> расположен в Приволжском районе 
-            Казани, по соседству с жилым комплексом Изумрудный. Рядом с поселком есть все для комфортной жизни.
+            <span className="text-orange-400 font-medium">{t("text328")}</span>{t("text329")}
           </p>
           <p>
-            Хорошая транспортная и пешеходная доступность, социальная и инженерная инфраструктура: детские сады, 
-            школы, административные учреждения.
+            {t("text330")}
           </p>
         </div>
 

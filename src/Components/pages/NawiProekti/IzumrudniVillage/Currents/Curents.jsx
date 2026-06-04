@@ -1,8 +1,9 @@
 import React from 'react';
 import rt from "../../../../../assets/Image/Rectangle 92 (4).png"
-
+import { useTranslation } from '../../../../../../node_modules/react-i18next';
 
 const CurrentOffers = () => {
+  const { t } = useTranslation();
   const offers = [
     {
       title: "PRIVATE HOUSE ON A PLOT",
@@ -29,7 +30,7 @@ const CurrentOffers = () => {
       <div className="grid md:grid-cols-2 gap-8">
         {offers.map((offer, index) => (
           <div key={index} className="flex flex-col">
-            {/* Акс */}
+           
             <div className="mb-6 overflow-hidden rounded-sm">
               <img 
                 src={offer.image} 

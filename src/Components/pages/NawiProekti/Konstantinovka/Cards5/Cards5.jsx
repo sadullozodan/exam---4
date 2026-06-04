@@ -1,21 +1,22 @@
 import { CiLocationOn } from "react-icons/ci"; 
 import React from 'react';
-
+import { useTranslation } from '../../../../../../node_modules/react-i18next';
 
 const OtherProjects = () => {
+  const {t} = useTranslation();
   const projects = [
     {
       id: 1,
-      title: 'ИЗУМРУДНЫЙ VILLAGE',
-      location: '8 минут от метро Дубравная.',
-      status: 'Дома сдаются',
+      title: t("text290"),
+      location: t("text348"),
+      status: t("text349"),
       image: 'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=800&q=80',
     },
     {
       id: 2,
       title: 'IQ CLUB',
-      location: 'Начало строительства',
-      status: '- I квартал 2024 года',
+      location: t("text350"),
+      status: t("text351"),
       image: 'https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=800&q=80',
     }
   ];
@@ -23,7 +24,7 @@ const OtherProjects = () => {
     <section className="bg-white py-16 px-4">
       <div className="max-w-7xl mx-auto">
         <h2 className="text-3xl md:text-4xl font-bold mb-12 uppercase tracking-tight text-gray-900">
-          ДРУГИЕ <span className="text-[#f1a35b]">ПРОЕКТЫ</span>
+          {t("text352")} <span className="text-[#f1a35b]">{t("text353")}</span>
         </h2>
         <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
           {projects.map((project) => (

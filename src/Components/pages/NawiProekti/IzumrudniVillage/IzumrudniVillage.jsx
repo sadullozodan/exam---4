@@ -9,6 +9,7 @@ import BookingBanner from "./CallTo/CallTo";
 import OtherProjects from "./OtherProject/OtherProject";
 import SalesOfficeMap from "./Oficepr/Oficepr";
 import {ScrollToTop} from "../../../../ScrollTop/ScrollTop"
+
 export default function IzumrudniVillage() {
   const { t, i18n } = useTranslation();
   return (
@@ -24,8 +25,8 @@ export default function IzumrudniVillage() {
           {t('text137')}
         </p>
         <h1 className="text-5xl lg:text-7xl font-bold italic">
-          <span className="text-orange-500">ИЗУМРУДНЫЙ</span>
-          <span className="text-white uppercase">{} Village</span>
+          <span className="text-orange-500">{t("text331")}</span>
+          <span className="text-white uppercase">Village</span>
         </h1>
       </div>
     </section>

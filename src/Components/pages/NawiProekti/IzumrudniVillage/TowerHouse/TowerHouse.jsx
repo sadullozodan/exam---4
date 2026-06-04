@@ -1,41 +1,40 @@
 import React, { useState } from 'react';
 import tw from "../../../../../assets/Image/Rectangle 195 (1).png"
 import tw1 from "../../../../../assets/Image/Rectangle 196 (1).png"
-
+import { useTranslation } from '../../../../../../node_modules/react-i18next';
 
 const TownhouseLayout = () => {
   const [activeFloor, setActiveFloor] = useState(1);
-
+  const {t}= useTranslation()
   const features = [
-    "Гостиная",
-    "2 спальных комнаты",
-    "3 ванные комнаты",
-    "1 комната свободной планировки",
-    "Детская комната"
+    { id: 1, text: t("text314") },
+    { id: 2, text: t("text315") },
+    { id: 3, text: t("text316") },
+    { id: 4, text: t("text317") },
   ];
   return (
     <section className="bg-white py-36 px-6 font-sans max-w-7xl mx-auto text-[#222]">
       <div className="grid lg:grid-cols-2 gap-12 items-center">
         <div>
           <h2 className="text-3xl font-bold uppercase tracking-wider mb-8">
-            ПЛАНИРОВКИ <span className="text-[#f2a96b] font-light italic">ТАУНХАУСОВ</span>
+            {t("text307")}<span className="text-[#f2a96b] font-light italic">{t("text308")}</span>
           </h2>
           
           <div className="text-gray-700 space-y-4 mb-8 text-lg leading-snug">
             <p>
-              Таунхаусы в коттеджном поселке Изумрудный Village представлены в двух вариантах планировки.
+              {t("text309")}
             </p>
             <p>
-              В настоящий момент для продажи доступны площадью в 150 м2
+              {t("text310")}
             </p>
           </div>
 
           <div className="mb-10">
-            <h3 className="font-bold text-sm tracking-widest mb-6 uppercase">КАЖДЫЙ ТАУНХАУС ВКЛЮЧАЕТ В СЕБЯ:</h3>
+            <h3 className="font-bold text-sm tracking-widest mb-6 uppercase">{t("text311")}</h3>
             <ul className="space-y-4">
               {features.map((item, idx) => (
                 <li key={idx} className="flex items-center gap-4 text-gray-800">
-                  <span className="text-[#f2a96b] text-xl">✓</span> {item}
+                  <span className="text-[#f2a96b] text-xl">✓</span> {item.text}
                 </li>
               ))}
             </ul>
@@ -49,7 +48,7 @@ const TownhouseLayout = () => {
                 : 'border-gray-200 text-gray-400'
               }`}
             >
-              <div className="font-bold">Первый этаж</div>
+              <div className="font-bold">{t("text312")}</div>
               <div className="text-sm">75 м2</div>
             </button> 
             <button 
@@ -60,7 +59,7 @@ const TownhouseLayout = () => {
                 : 'bg-[#e5e5e5] text-gray-500'
               }`}
             >
-              <div className="font-bold">Второй этаж</div>
+              <div className="font-bold">{t("text313")}</div>
               <div className="text-sm opacity-90">75 м2</div>
             </button>
           </div>

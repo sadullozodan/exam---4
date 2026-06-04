@@ -1,18 +1,19 @@
 import React from 'react';
 import img from "../../../../../assets/Image/Rectangle 88 (1).png"
-
+import {useTranslation} from "../../../../../../node_modules/react-i18next";
 const OtherProjects = () => {
+  const {t} = useTranslation  ();
   const projects = [
     {
       title: "IQ CLUB",
-      location: "Начало строительства",
-      status: "I квартал 2024 года",
+      location: t("text300"),
+      status: t("text301"),
       image: img,
     },
     {
-      title: "ДОМА В ЗИМНЕЙ ГОРКЕ",
-      location: "10 минут от Казанского аэропорта.",
-      status: "Все дома сданы",
+      title: t("text302"),
+      location: t("text303"),
+      status: t("text304"),
       image: img,
     }
   ];
@@ -20,7 +21,7 @@ const OtherProjects = () => {
   return (
     <section className="py-16 px-6 max-w-7xl mx-auto font-sans">
       <h2 className="text-3xl font-bold uppercase tracking-tight mb-12">
-        ДРУГИЕ <span className="text-[#f2a96b] font-light italic">ПРОЕКТЫ</span>
+       {t("text305")}  <span className="text-[#f2a96b] font-light italic">{t("text306")}</span>
       </h2>
       <div className="grid md:grid-cols-2 gap-10">
         {projects.map((project, index) => (
